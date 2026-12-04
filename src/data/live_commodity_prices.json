@@ -1,18 +1,18 @@
 {
   "oracleName": "Circlo-MCX-LME-Decentralized-Oracle-v1",
   "benchmarkExchange": "MCX (India) / LME (London Metal Exchange)",
-  "lastRefreshed": "2026-12-03T22:52:11.846Z",
-  "integritySignature": "0xa7a9f999fe76d10df6071da509f68a89",
+  "lastRefreshed": "2026-12-04T12:04:33.723Z",
+  "integritySignature": "0x485b39888b27f175fafadc7e9c546caf",
   "status": "SYNCHRONIZED_ACTIVE",
   "enforcedCedarPolicy": "POLICY_2_FAIR_FLOOR_PRICE",
   "prices": [
     {
       "id": "copper_clean",
       "name": "Copper (Grade 1 / Wire)",
-      "pricePerKg": 811,
-      "floorPrice85": 689,
+      "pricePerKg": 809,
+      "floorPrice85": 688,
       "unit": "₹/kg",
-      "change24h": "+2.4%",
+      "change24h": "+2.17%",
       "trend": "up",
       "category": "Non-Ferrous",
       "cedarFloorRule": "forbid where offeredPrice < benchmark * 0.85"
@@ -20,10 +20,10 @@
     {
       "id": "copper_mixed",
       "name": "Copper (Transformer / Armature)",
-      "pricePerKg": 658,
-      "floorPrice85": 559,
+      "pricePerKg": 654,
+      "floorPrice85": 556,
       "unit": "₹/kg",
-      "change24h": "+1.48%",
+      "change24h": "+0.94%",
       "trend": "up",
       "category": "Non-Ferrous",
       "cedarFloorRule": "forbid where offeredPrice < benchmark * 0.85"
@@ -31,21 +31,21 @@
     {
       "id": "aluminum_extrusion",
       "name": "Aluminum (Extrusion / Heatsinks)",
-      "pricePerKg": 219,
-      "floorPrice85": 186,
+      "pricePerKg": 218,
+      "floorPrice85": 185,
       "unit": "₹/kg",
-      "change24h": "+0.49%",
-      "trend": "up",
+      "change24h": "+0.06%",
+      "trend": "neutral",
       "category": "Non-Ferrous",
       "cedarFloorRule": "forbid where offeredPrice < benchmark * 0.85"
     },
     {
       "id": "pcb_grade_a",
       "name": "Telecom / Server PCBs (Gold-plated)",
-      "pricePerKg": 1451,
-      "floorPrice85": 1233,
+      "pricePerKg": 1436,
+      "floorPrice85": 1221,
       "unit": "₹/kg",
-      "change24h": "-1.66%",
+      "change24h": "-2.66%",
       "trend": "down",
       "category": "Precious E-Scrap",
       "cedarFloorRule": "forbid where offeredPrice < benchmark * 0.85"
@@ -56,7 +56,7 @@
       "pricePerKg": 527,
       "floorPrice85": 448,
       "unit": "₹/kg",
-      "change24h": "-1.55%",
+      "change24h": "-1.56%",
       "trend": "down",
       "category": "Precious E-Scrap",
       "cedarFloorRule": "forbid where offeredPrice < benchmark * 0.85"
@@ -64,10 +64,10 @@
     {
       "id": "lithium_cells",
       "name": "Li-Ion Black Mass / Cobalt Scrap",
-      "pricePerKg": 886,
-      "floorPrice85": 753,
+      "pricePerKg": 897,
+      "floorPrice85": 762,
       "unit": "₹/kg",
-      "change24h": "-3.13%",
+      "change24h": "-2.01%",
       "trend": "down",
       "category": "Critical Minerals",
       "cedarFloorRule": "forbid where offeredPrice < benchmark * 0.85"
@@ -75,21 +75,21 @@
     {
       "id": "brass_scrap",
       "name": "Brass Terminals & Connectors",
-      "pricePerKg": 468,
-      "floorPrice85": 398,
+      "pricePerKg": 470,
+      "floorPrice85": 400,
       "unit": "₹/kg",
-      "change24h": "+0.05%",
-      "trend": "neutral",
+      "change24h": "+0.47%",
+      "trend": "up",
       "category": "Non-Ferrous",
       "cedarFloorRule": "forbid where offeredPrice < benchmark * 0.85"
     },
     {
       "id": "e_steel",
       "name": "Transformer Core CRGO Steel",
-      "pricePerKg": 71,
-      "floorPrice85": 60,
+      "pricePerKg": 72,
+      "floorPrice85": 61,
       "unit": "₹/kg",
-      "change24h": "+0.68%",
+      "change24h": "+0.97%",
       "trend": "up",
       "category": "Ferrous",
       "cedarFloorRule": "forbid where offeredPrice < benchmark * 0.85"
