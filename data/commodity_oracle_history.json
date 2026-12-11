@@ -1,5 +1,10 @@
 [
   {
+    "timestamp": "2026-12-11T12:50:18.247Z",
+    "signature": "0x2c881db00fb5bc9401b7319176b0fdfb",
+    "pricesCount": 8
+  },
+  {
     "timestamp": "2026-12-10T12:05:02.330Z",
     "signature": "0x8ecaf80b1d80ec8ede3dfcab24da895c",
     "pricesCount": 8
@@ -142,11 +147,6 @@
   {
     "timestamp": "2026-11-12T04:55:34.367Z",
     "signature": "0x511d06b811e51cca57c31f9300138816",
-    "pricesCount": 8
-  },
-  {
-    "timestamp": "2026-11-11T03:47:54.546Z",
-    "signature": "0xa7c6fa96deb16060b479e539f9e95947",
     "pricesCount": 8
   }
 ]
